@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Python Foundations project cover" width="100%">
+</div>
+
 # Python Fundamentals
 
 **Learning notebook | AI Skills introductory exercises**
